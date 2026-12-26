@@ -1,0 +1,62 @@
+#  ______                   _                 ____          _
+# |  ____|                 | |               / __ \        | |
+# | |__ ___ _ __ _ __   __| | ___  _ __ ___| |  | |_ __ __| | ___ _ __ ___
+# |  __/ _ \ '__| '_ \ / _` |/ _ \| '_ \   | |  | | '__/ _` |/ _ \ '__/ __|
+# | | |  __/ |  | | | | (_| | (_) | | | |  | |__| | | | (_| |  __/ |  \__ \
+# |_|  \___|_|  |_| |_|\__,_|\___/|_| |_|   \____/|_|  \__,_|\___|_|  |___/
+#
+# FernandO-Orders ayarlari  -  by FERNan256556
+
+settings:
+  # Bir oyuncunun ayni anda en fazla kac aktif siparisi olabilir
+  max-active-orders: 3
+
+  # Bir sipariste istenebilecek maksimum item miktari
+  max-item-amount: 2304
+
+  # Siparis menusu (GUI) acik mi?
+  gui-enabled: true
+
+  # Siparis menusunun boyutu (9'un kati, 18-54 arasi)
+  gui-size: 54
+
+# ==============================
+#  RPG sistemi (RPG SMP)
+# ==============================
+rpg:
+  # RPG sistemi acik mi? (itibar, unvan, zorluk)
+  enabled: true
+
+  # Teslimatta kazanilan temel itibar (zorluk carpani ile carpilir)
+  base-reputation: 10
+
+  # Siparis bu kadar dakika icinde teslim edilirse hizli teslimat bonusu verilir
+  speed-bonus-minutes: 10
+  speed-bonus-reputation: 5
+
+  # Zorluk seviyeleri:
+  #   multiplier     -> kazanilan itibar carpani
+  #   min-reputation -> bu zorlukta siparis acmak icin gereken itibar
+  rarities:
+    KOLAY:
+      multiplier: 1.0
+      min-reputation: 0
+    ORTA:
+      multiplier: 2.0
+      min-reputation: 0
+    ZOR:
+      multiplier: 3.0
+      min-reputation: 50
+    EFSANEVI:
+      multiplier: 5.0
+      min-reputation: 200
+
+  # Itibar esikleri ve unvanlar (itibar -> unvan)
+  levels:
+    0: "Gezgin"
+    50: "Çırak Tüccar"
+    150: "Tüccar"
+    400: "Kervancı"
+    1000: "Usta Tüccar"
+    2500: "Ticaret Lordu"
+    5000: "Efsanevi Tüccar"

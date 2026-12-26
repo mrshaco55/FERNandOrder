@@ -1,0 +1,21 @@
+#  ______                   _                 ____          _
+# |  ____|                 | |               / __ \        | |
+# | |__ ___ _ __ _ __   __| | ___  _ __ ___| |  | |_ __ __| | ___ _ __ ___
+# |  __/ _ \ '__| '_ \ / _` |/ _ \| '_ \   | |  | | '__/ _` |/ _ \ '__/ __|
+# | | |  __/ |  | | | | (_| | (_) | | | |  | |__| | | | (_| |  __/ |  \__ \
+# |_|  \___|_|  |_| |_|\__,_|\___/|_| |_|   \____/|_|  \__,_|\___|_|  |___/
+#
+# FernandO-Orders ayarlari  -  by FERNan256556
+
+settings:
+  # Bir oyuncunun ayni anda en fazla kac aktif siparisi olabilir
+  max-active-orders: 3
+
+  # Bir sipariste istenebilecek maksimum item miktari
+  max-item-amount: 2304
+
+  # Siparis menusu (GUI) acik mi?
+  gui-enabled: true
+
+  # Siparis menusunun boyutu (9'un kati, 18-54 arasi)
+  gui-size: 54

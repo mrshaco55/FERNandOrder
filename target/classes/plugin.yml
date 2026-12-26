@@ -1,0 +1,21 @@
+﻿name: FernandO-Orders
+version: '1.0.0'
+main: com.fernando.orders.FernandOOrders
+api-version: '1.21'
+description: SMP sunuculari icin oyuncu siparis sistemi
+author: FERNan256556
+softdepend: [Vault]
+
+commands:
+  order:
+    description: Siparis sistemi komutu
+    usage: /<command> help
+    aliases: [orders, siparis]
+
+permissions:
+  fernando.orders.use:
+    description: Siparis sistemi temel kullanim yetkisi
+    default: true
+  fernando.orders.admin:
+    description: Siparis sistemi admin yetkisi (sil, yenile)
+    default: op
